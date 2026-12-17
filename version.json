@@ -1,8 +1,8 @@
 {
-    "versionCode":  4,
-    "versionName":  "1.3",
-    "sha256":  "63903d775bd2de770396bc27707b46c7e0df91fc72c4efc8206580372747d1b3",
-    "apkUrl":  "https://github.com/kodedevv-afk/PCKeyboard-releases/releases/download/v1.3/PCKeyboard-v1.3.apk",
-    "notes":  "v1.3: Added dedicated 1-0 numbers row to Mobile view (with toggle in Quick Settings \u0026 Customize).",
-    "publishedAt":  "2026-12-17T22:36:37Z"
+    "versionCode":  5,
+    "versionName":  "2.0",
+    "sha256":  "07a2d2f97e1e8cdfd2ac99312422876b3fa43475773788959bed5b8f4522923a",
+    "apkUrl":  "https://github.com/kodedevv-afk/PCKeyboard-releases/releases/download/v2.0/PCKeyboard-v2.0.apk",
+    "notes":  "v2.0 Studio UI Overhaul: Streamlined Mobile \u0026 PC Studio modes (removed unused 104/Nav/Trackpad clutter), sculpted 3D gradient keycaps with spring press physics, floating key preview popups, Spacebar horizontal cursor glide, single unified command bar + collapsible studio drawer, 4 luxury hardware themes (Obsidian Glass, Titanium Light, Studio Orange, Midnight Aurora), polished Emoji \u0026 Clipboard panels, and redesigned dark-first Studio companion app with live theme swatches.",
+    "publishedAt":  "2026-12-17T23:09:52Z"
 }
