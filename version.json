@@ -1,8 +1,8 @@
-﻿{
+{
     "versionCode":  3,
     "versionName":  "1.2",
     "sha256":  "04c3a223fa1d3446d0b22dff47dd3b9937603351c87ca9274ade367a08954311",
     "apkUrl":  "https://github.com/kodedevv-afk/PCKeyboard-releases/releases/download/v1.2/PCKeyboard-v1.2.apk",
     "notes":  "v1.2: Gboard-style Emoji Picker + Categories + Search + Long-press Skin Tones, Predictive Text \u0026 Next-Word Suggestions, Clipboard History \u0026 Copy/Paste Panel, Mobile View \u0026 PC Mode Switcher, and 1-tap Floating Bubble Toggle.",
-    "publishedAt":  "2026-12-17T10:10:01Z"
+    "publishedAt":  "2026-12-17T10:11:08Z"
 }

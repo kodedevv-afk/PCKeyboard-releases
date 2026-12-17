@@ -1,4 +1,4 @@
-﻿# PCKeyboard Releases
+# PCKeyboard Releases
 
 OTA APK releases for **PCKeyboard** (Android PC + Mobile + Gboard Emoji/Clipboard/Predictive Text Keyboard).
 
