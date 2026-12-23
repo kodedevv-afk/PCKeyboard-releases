@@ -1,8 +1,8 @@
 {
-    "versionCode":  6,
-    "versionName":  "2.1",
-    "sha256":  "f0235314fc216838ae27345f68ff0ddc074018a8978bb04bdbcb6b9e305a14a7",
-    "apkUrl":  "https://github.com/kodedevv-afk/PCKeyboard-releases/releases/download/v2.1/PCKeyboard-v2.1.apk",
-    "notes":  "v2.1: Major Prediction, Font/Color, Emoji/Kaomoji/Sticker \u0026 Minimal UI Upgrade — 2,000+ word offline dictionary with typo transposition correction, personal email/shortcut prediction (@, @@, saved emails), borderless frequent-first Emoji drawer + Google ()*^^ Kaomoji tab + original Profound PNG/Text-Art Stickers, 12 live Unicode typing fonts + custom key/rich-text colors, clean distraction-free 3-slot suggestion strip, Shift auto-return to lowercase ABCs, and ? on shifted numbers row.",
-    "publishedAt":  "2026-12-23T05:21:59Z"
+    "versionCode":  7,
+    "versionName":  "2.2",
+    "sha256":  "c99b0f615d92e7e3016e0eff52dfd903d48459ffcc6e026aa9939eb631d77261",
+    "apkUrl":  "https://github.com/kodedevv-afk/PCKeyboard-releases/releases/download/v2.2/PCKeyboard-v2.2.apk",
+    "notes":  "v2.2: Fixed live Unicode font \u0026 color injection across Samsung Notes, WhatsApp, and floating overlay mode — resolved TYPE_NULL raw-key bypass in AccessibilityNodeTargetAdapter \u0026 custom editors, added surrogate-safe Backspace, added live Blue Caps colored letters, added 1-tap Rich HTML Color paste for Samsung Notes/Docs/Gmail (● Notes), and added 1-tap Colored Text PNG sticker send for WhatsApp/Chat (● PNG).",
+    "publishedAt":  "2026-12-23T07:07:52Z"
 }
