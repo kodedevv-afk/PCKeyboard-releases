@@ -1,8 +1,8 @@
 {
-    "versionCode":  5,
-    "versionName":  "2.0",
-    "sha256":  "07a2d2f97e1e8cdfd2ac99312422876b3fa43475773788959bed5b8f4522923a",
-    "apkUrl":  "https://github.com/kodedevv-afk/PCKeyboard-releases/releases/download/v2.0/PCKeyboard-v2.0.apk",
-    "notes":  "v2.0 Studio UI Overhaul: Streamlined Mobile \u0026 PC Studio modes (removed unused 104/Nav/Trackpad clutter), sculpted 3D gradient keycaps with spring press physics, floating key preview popups, Spacebar horizontal cursor glide, single unified command bar + collapsible studio drawer, 4 luxury hardware themes (Obsidian Glass, Titanium Light, Studio Orange, Midnight Aurora), polished Emoji \u0026 Clipboard panels, and redesigned dark-first Studio companion app with live theme swatches.",
-    "publishedAt":  "2026-12-17T23:09:52Z"
+    "versionCode":  6,
+    "versionName":  "2.1",
+    "sha256":  "f0235314fc216838ae27345f68ff0ddc074018a8978bb04bdbcb6b9e305a14a7",
+    "apkUrl":  "https://github.com/kodedevv-afk/PCKeyboard-releases/releases/download/v2.1/PCKeyboard-v2.1.apk",
+    "notes":  "v2.1: Major Prediction, Font/Color, Emoji/Kaomoji/Sticker \u0026 Minimal UI Upgrade — 2,000+ word offline dictionary with typo transposition correction, personal email/shortcut prediction (@, @@, saved emails), borderless frequent-first Emoji drawer + Google ()*^^ Kaomoji tab + original Profound PNG/Text-Art Stickers, 12 live Unicode typing fonts + custom key/rich-text colors, clean distraction-free 3-slot suggestion strip, Shift auto-return to lowercase ABCs, and ? on shifted numbers row.",
+    "publishedAt":  "2026-12-23T05:21:59Z"
 }
